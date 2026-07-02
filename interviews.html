@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Interview-Teilnahme — Forecast Solutions</title>
-<meta name="description" content="Melden Sie sich für ein Interview bei Forecast Solutions an und teilen Sie Ihre Erfahrungen, Bedürfnisse und Meinungen mit unserem Research-Team.">
+<title>Als Interviewer:in arbeiten — Forecast Solutions</title>
+<meta name="description" content="Werden Sie Interviewer:in bei Forecast Solutions — Job im Stundenlohn. Führen Sie Konsumentenbefragungen und Interviews für unsere Marktforschungsprojekte durch.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -18,7 +18,7 @@
         <li><a href="leistungen.html">Leistungen</a></li>
         <li><a href="ueber-uns.html">Über uns</a></li>
         <li><a href="tester-werden.html">Tester werden</a></li>
-        <li><a href="interviews.html">Interviews</a></li>
+        <li><a href="interviews.html">Interviewer werden</a></li>
         <li><a href="kontakt.html">Kontakt</a></li>
       </ul>
     </nav>
@@ -33,9 +33,9 @@
 
 <section class="page-header">
   <div class="container">
-    <span class="eyebrow">Für Teilnehmende</span>
-    <h1>An einem Interview teilnehmen</h1>
-    <p>Teilen Sie Ihre Erfahrungen, Bedürfnisse und Meinungen in einem persönlichen Gespräch mit unserem Research-Team — telefonisch, online oder vor Ort.</p>
+    <span class="eyebrow">Job im Stundenlohn</span>
+    <h1>Als Interviewer:in arbeiten</h1>
+    <p>Sie führen im Auftrag von Forecast Solutions Interviews und Konsumentenbefragungen durch — telefonisch, online oder vor Ort. Flexible Einsätze, Bezahlung im Stundenlohn.</p>
   </div>
 </section>
 
@@ -44,29 +44,29 @@
     <div class="grid-2">
       <div>
         <span class="eyebrow">Ablauf</span>
-        <h2>Was Sie erwartet</h2>
+        <h2>So läuft die Bewerbung ab</h2>
         <div class="process">
           <div class="process-step">
             <span class="num">01</span>
-            <h3>Anmeldung</h3>
-            <p>Sie melden sich mit Ihren Angaben und bevorzugten Themen für das Interview an.</p>
+            <h3>Bewerbung</h3>
+            <p>Sie füllen das Formular mit Ihren Angaben, Verfügbarkeit und allfälliger Erfahrung aus.</p>
           </div>
           <div class="process-step">
             <span class="num">02</span>
-            <h3>Terminvereinbarung</h3>
-            <p>Wir kontaktieren Sie, sobald ein passendes Interview ansteht, und stimmen einen Termin ab.</p>
+            <h3>Kennenlernen</h3>
+            <p>Wir melden uns für ein kurzes Gespräch und erklären Ablauf, Vergütung und die anstehenden Projekte.</p>
           </div>
           <div class="process-step">
             <span class="num">03</span>
-            <h3>Gespräch</h3>
-            <p>Das Interview dauert in der Regel 20–45 Minuten und findet telefonisch, online oder persönlich statt.</p>
+            <h3>Erster Einsatz</h3>
+            <p>Nach einer kurzen Einführung führen Sie erste Interviews eigenständig durch — telefonisch, online oder vor Ort.</p>
           </div>
         </div>
-        <div class="margin-note">Vertraulich, freiwillig, jederzeit abbrechbar</div>
+        <div class="margin-note">Bezahlung im Stundenlohn, flexible Einsatzplanung, keine Vorerfahrung zwingend nötig</div>
       </div>
 
       <form class="data-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
-        <input type="hidden" name="Formular" value="Interview-Anmeldung">
+        <input type="hidden" name="Formular" value="Bewerbung Interviewer:in">
         <div class="form-row">
           <div class="field">
             <label for="i-vorname">Vorname</label>
@@ -84,11 +84,26 @@
           </div>
           <div class="field">
             <label for="i-telefon">Telefon</label>
-            <input type="tel" id="i-telefon" name="Telefon">
+            <input type="tel" id="i-telefon" name="Telefon" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="i-wohnort">Wohnort (PLZ / Ort)</label>
+            <input type="text" id="i-wohnort" name="Wohnort" required>
+          </div>
+          <div class="field">
+            <label for="i-pensum">Gewünschtes Pensum</label>
+            <select id="i-pensum" name="Pensum" required>
+              <option value="">Bitte wählen</option>
+              <option>Gelegentlich (ein paar Stunden pro Monat)</option>
+              <option>Regelmässig (mehrere Stunden pro Woche)</option>
+              <option>Auf Abruf, flexibel</option>
+            </select>
           </div>
         </div>
         <div class="field">
-          <label for="i-format">Bevorzugtes Format</label>
+          <label for="i-format">Bevorzugtes Format für Einsätze</label>
           <select id="i-format" name="Format" required>
             <option value="">Bitte wählen</option>
             <option>Telefonisch</option>
@@ -98,14 +113,14 @@
           </select>
         </div>
         <div class="field">
-          <label for="i-themen">Themen, zu denen Sie gerne Auskunft geben</label>
-          <textarea id="i-themen" name="Themen" placeholder="z. B. Konsumverhalten, digitale Dienstleistungen, Nachhaltigkeit…"></textarea>
+          <label for="i-erfahrung">Erfahrung mit Interviews oder Befragungen</label>
+          <textarea id="i-erfahrung" name="Erfahrung" placeholder="z. B. bisherige Tätigkeiten, Studium, Freiwilligenarbeit — auch ohne Erfahrung willkommen"></textarea>
         </div>
         <div class="checkbox-row">
           <input type="checkbox" id="i-datenschutz" name="Einwilligung" required>
-          <label for="i-datenschutz">Ich bin damit einverstanden, dass meine Angaben zur Vermittlung von Interviews gespeichert und verwendet werden.</label>
+          <label for="i-datenschutz">Ich bin damit einverstanden, dass meine Angaben zur Bearbeitung dieser Bewerbung gespeichert und verwendet werden.</label>
         </div>
-        <button type="submit" class="btn btn-primary">Zur Interview-Teilnahme anmelden</button>
+        <button type="submit" class="btn btn-primary">Jetzt bewerben</button>
         <div class="form-status"></div>
       </form>
     </div>
@@ -131,7 +146,7 @@
         <h4>Mitmachen</h4>
         <ul>
           <li><a href="tester-werden.html">Tester werden</a></li>
-          <li><a href="interviews.html">Interview-Teilnahme</a></li>
+          <li><a href="interviews.html">Als Interviewer:in arbeiten</a></li>
         </ul>
       </div>
       <div>
